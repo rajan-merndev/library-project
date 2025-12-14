@@ -11,9 +11,7 @@ const HeroSection = () => {
       <div className="max-w-7xl mx-auto px-4 text-center">
 
         {/* Animated Heading */}
-        <h1
-          className="text-5xl md:text-7xl font-extrabold text-white drop-shadow-xl animate-[fadeInDown_1s_ease-in-out]"
-        >
+        <h1 className="text-5xl md:text-7xl font-extrabold text-white drop-shadow-xl animate-[fadeInDown_1s_ease-in-out]">
           <span className="text-yellow-300">Discover</span> Your Next Book
         </h1>
 
@@ -24,9 +22,14 @@ const HeroSection = () => {
 
         {/* Explore Button */}
         <div className="mt-8 animate-[fadeInUp_1.2s_ease-in-out]">
-          <button className="px-8 py-3 bg-gradient-to-r from-yellow-300 to-yellow-500 text-black font-bold text-lg rounded-full shadow-xl hover:scale-110 transition duration-300">
+          <a
+            href="https://www.google.com/search?q=books"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block px-8 py-3 bg-gradient-to-r from-yellow-300 to-yellow-500 text-black font-bold text-lg rounded-full shadow-xl transform hover:scale-110 transition duration-300"
+          >
             Explore Books
-          </button>
+          </a>
         </div>
 
         {/* Glassmorphism Box */}
