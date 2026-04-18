@@ -7,10 +7,12 @@ import About from './Components/About';
 import Services from './Components/Services';
 import Contact from './Components/Contact';
 import Footer from './Components/Footer';
+import WelcomePopup from './Components/Welcomepopup';
 
 const App = () => {
   return (
     <div className="font-sans scroll-smooth">
+      <WelcomePopup/>
       <Navbar />
 
       {/* Hero Section */}

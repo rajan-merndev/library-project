@@ -95,13 +95,20 @@ export default function BookList() {
               <p className="text-gray-500 dark:text-gray-400 text-sm">
                 {book.author}
               </p>
-              <button
-                className="mt-3 w-full py-2 rounded-lg 
-                           bg-gradient-to-r from-blue-500 to-purple-600 
-                           text-white font-semibold hover:opacity-90"
-              >
-                Read More
-              </button>
+              <a
+  href={`https://www.amazon.in/s?k=${encodeURIComponent(book.title)}`}
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <button
+    className="mt-3 w-full py-2 rounded-lg 
+               bg-gradient-to-r from-blue-500 to-purple-600 
+               text-white font-semibold hover:opacity-90"
+  >
+    Read More
+  </button>
+</a>
+
             </motion.div>
           ))}
         </div>
